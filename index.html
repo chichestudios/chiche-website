@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chiche | Join the waitlist</title>
-<meta name="description" content="Chiche Studios presents Chiche. Streetwear raised on old school Nollywood. Join the waitlist.">
-<meta property="og:title" content="Chiche | Join the waitlist">
-<meta property="og:description" content="Streetwear raised on old school Nollywood. Join the waitlist for a first look at the drop.">
+<title>Chiche | Shop the collection</title>
+<meta name="claude:search" content="A streetwear brand shop styled like old Nollywood home video covers. Shoppers browse five clothing pieces shown as VCD covers with prices, open a product, pick size and colour, and add to a cart that checks out as a pre order. It has a blue warning screen intro, an old TV slideshow and VHS scan lines.">
+<meta name="description" content="Chiche Studios presents Chiche. Streetwear raised on old school Nollywood. Pre order the first collection.">
+<meta property="og:title" content="Chiche | Shop the collection">
+<meta property="og:description" content="Streetwear raised on old school Nollywood. Pre order the first collection.">
 <meta property="og:image" content="https://wearchiche.com/assets/chiche-logo.png">
 <meta property="og:url" content="https://wearchiche.com/">
 <meta property="og:type" content="website">
@@ -16,302 +17,209 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo+Black&family=Archivo+Narrow:wght@600;700&family=Yellowtail&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --cream:#F3EBDD; --black:#171717; --purple:#7041A6; --purple-deep:#2a1645;
-  --sage:#A3AD8C; --pink:#FF168B; --pink-press:#E00077; --gold:#FFD23F; --error:#B3261E;
-  --title:"Abril Fatface", "Bodoni MT Black", Georgia, serif;
-  --heavy:"Archivo Black", "Arial Black", sans-serif;
-  --narrow:"Archivo Narrow", "Arial Narrow", sans-serif;
-  --script:"Yellowtail", "Brush Script MT", cursive;
-  --body:"DM Sans", system-ui, sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#1c1a19;color:var(--cream);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;
-  background-image:radial-gradient(ellipse at 30% 20%, #2b2622 0%, #151312 70%)}
-img{display:block;max-width:100%}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--pink);color:var(--black);padding:12px 16px;font-weight:700;z-index:100}
-.skip:focus{left:8px}
-
-.stage{max-width:1240px;margin:0 auto;padding:40px 24px 56px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:44px;align-items:center}
-
-/* ===== The VCD jacket ===== */
-.jacket{container-type:inline-size;position:relative;aspect-ratio:1/1.12;overflow:hidden;isolation:isolate;
-  border-radius:6px 9px 5px 8px;transform:rotate(-.6deg);
-  box-shadow:0 2px 0 rgba(255,255,255,.08), 0 30px 70px rgba(0,0,0,.65), 0 8px 18px rgba(0,0,0,.5);
-  background:
-    linear-gradient(180deg, #5b3390 0%, #7041A6 22%, #a487c6 46%, #e9e0ee 66%, #fbf7f0 78%, #fbf7f0 100%)}
-/* studio sky clouds */
-.jacket::before{content:"";position:absolute;inset:0 0 35% 0;z-index:0;opacity:.55;mix-blend-mode:soft-light;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' preserveAspectRatio='none'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .014' numOctaves='5' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.8 -.8'/%3E%3C/filter%3E%3Crect width='800' height='600' filter='url(%23c)'/%3E%3C/svg%3E");
-  background-size:100% 100%}
-/* scanned print wear: grain, yellowing, creases, scuffed edges */
-.wear{position:absolute;inset:0;z-index:20;pointer-events:none}
-.wear::before{content:"";position:absolute;inset:0;mix-blend-mode:multiply;opacity:.6;
-  background:
-    linear-gradient(97deg, transparent 0 61.6%, rgba(0,0,0,.10) 61.8%, rgba(255,255,255,.35) 62%, transparent 62.4%),
-    linear-gradient(2deg, transparent 0 33.5%, rgba(0,0,0,.08) 33.7%, rgba(255,255,255,.25) 33.9%, transparent 34.2%),
-    radial-gradient(ellipse at 50% 50%, rgba(255,240,210,0) 55%, rgba(120,90,50,.28) 100%),
-    linear-gradient(rgba(255,226,180,.12), rgba(255,226,180,.12))}
-.wear::after{content:"";position:absolute;inset:0;opacity:.16;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.edge{position:absolute;inset:0;z-index:21;pointer-events:none;border-radius:inherit;
-  box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45), inset 0 0 6px rgba(255,255,255,.25);
-  background:
-    radial-gradient(circle at 0 0, rgba(255,255,255,.85) 0 1.4cqw, transparent 3cqw),
-    radial-gradient(circle at 100% 100%, rgba(255,255,255,.7) 0 1cqw, transparent 2.6cqw),
-    radial-gradient(circle at 100% 0, rgba(255,255,255,.5) 0 .6cqw, transparent 1.8cqw)}
-
-/* top furniture */
-.studio-tag{position:absolute;z-index:12;left:2.4cqw;top:2.4cqw;width:9.5cqw;background:#fff;border:.3cqw solid #1e5ab4;text-align:center;
-  font:400 .95cqw/1.1 var(--heavy);color:#c4102b;padding:.5cqw .3cqw .6cqw;box-shadow:.3cqw .3cqw 0 rgba(0,0,0,.35)}
-.studio-tag img{width:6.6cqw;height:6.6cqw;margin:0 auto .3cqw}
-.prod{position:absolute;z-index:12;left:14cqw;right:2.5cqw;top:2.2cqw;text-align:right;font:400 6.4cqw/.92 var(--heavy);text-transform:uppercase;letter-spacing:-.01em;
-  color:var(--pink);-webkit-text-stroke:.35cqw #fff;paint-order:stroke fill;text-shadow:.45cqw .45cqw 0 var(--black)}
-.prod span{display:block;font-size:.72em}
-
-.vcd{position:absolute;z-index:12;right:2.6cqw;top:18.5cqw;display:flex;flex-direction:column;align-items:flex-end;gap:1.6cqw;color:var(--black);
-  filter:drop-shadow(0 0 .8cqw rgba(255,255,255,.9))}
-.vcd .disc-logo{text-align:left;font-family:var(--heavy);line-height:.8}
-.vcd .disc-logo small{display:block;font:700 1.7cqw/1 var(--narrow);letter-spacing:.05em;margin-left:5.2cqw}
-.vcd .disc-logo b{display:block;font-weight:400;font-size:8.6cqw;letter-spacing:-.04em;
-  background:repeating-linear-gradient(180deg,var(--black) 0 .55cqw, transparent .55cqw .8cqw);-webkit-background-clip:text;background-clip:text;color:transparent}
-.vcd .disc-logo i{display:block;font:400 2.8cqw/1 var(--heavy);font-style:normal;letter-spacing:.12em;margin-top:.4cqw}
-.vcd .videocd{display:flex;flex-direction:column;align-items:center;font:700 1.9cqw/1 var(--narrow)}
-.vcd .videocd svg{width:6cqw;height:4cqw;margin-bottom:.4cqw}
-.rating{position:absolute;z-index:12;right:3cqw;top:50cqw;width:6.4cqw;height:6.4cqw;border-radius:50%;background:radial-gradient(circle,#fff6b0,#ffd23f 60%,#d89b00);
-  border:.4cqw solid #1b7a3a;display:grid;place-items:center;font:400 2.6cqw/1 var(--heavy);color:#c4102b;box-shadow:0 0 0 .25cqw #fff}
-
-/* cast collage */
-.cast{position:absolute;margin:0;z-index:5}
-.cast img{width:100%;height:auto;filter:drop-shadow(0 0 .7cqw rgba(255,255,255,.9)) drop-shadow(.8cqw 1.2cqw 1.4cqw rgba(30,10,50,.45))}
-.c1{left:-3cqw;top:17cqw;width:52cqw;transform:rotate(-6deg);z-index:6}
-.c2{left:30cqw;top:10cqw;width:34cqw;transform:rotate(3deg);z-index:7}
-.c3{left:56cqw;top:40cqw;width:36cqw;transform:rotate(-4deg);z-index:6}
-.c4{left:40cqw;top:50cqw;width:22cqw;transform:rotate(-8deg);z-index:8}
-.c5{left:77cqw;top:64cqw;width:24cqw;transform:rotate(12deg);z-index:9}
-.c6{left:61cqw;top:66cqw;width:22cqw;transform:rotate(-5deg);z-index:10}
-
-/* title block */
-.title-block{position:absolute;z-index:14;left:3cqw;bottom:4.2cqw;width:62cqw}
-.title{font:400 19cqw/.86 var(--title);letter-spacing:-.01em;color:var(--pink);
-  -webkit-text-stroke:.55cqw #fff;paint-order:stroke fill;text-shadow:.7cqw .7cqw 0 var(--black), 0 0 2cqw rgba(0,0,0,.35);
-  display:inline-block;transform:scaleY(1.12);transform-origin:bottom left}
-.amp{position:absolute;left:1.5cqw;bottom:6.5cqw;z-index:2;font:400 11cqw/1 var(--script);color:var(--gold);-webkit-text-stroke:.25cqw #7a3b00;paint-order:stroke fill;transform:rotate(-8deg);text-shadow:.3cqw .3cqw 0 rgba(0,0,0,.5)}
-.sub{display:block;margin-top:.8cqw;padding-left:9cqw;font:400 8.6cqw/.9 var(--title);color:#fff;-webkit-text-stroke:.4cqw var(--black);paint-order:stroke fill;text-shadow:.6cqw .6cqw 0 var(--black)}
-.sequel{position:absolute;z-index:14;left:64cqw;bottom:3cqw;font:400 20cqw/1 var(--title);color:var(--pink);-webkit-text-stroke:.5cqw #fff;paint-order:stroke fill;
-  text-shadow:.6cqw .6cqw 0 var(--black);transform:rotate(-14deg)}
-.credit{position:absolute;z-index:14;left:3cqw;right:3cqw;bottom:1.6cqw;font:700 2.35cqw/1 var(--narrow);text-transform:uppercase;letter-spacing:.01em;color:#fff;
-  text-shadow:.2cqw .2cqw 0 var(--black), 0 0 .6cqw rgba(0,0,0,.8)}
-
-/* ===== Signup panel: a video club flyer ===== */
-.panel{position:relative;background:var(--cream);color:var(--black);padding:34px 30px 30px;transform:rotate(.8deg);
-  box-shadow:0 24px 50px rgba(0,0,0,.55);border-radius:2px}
-.panel::before{content:"";position:absolute;left:50%;top:-14px;width:120px;height:30px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,22,139,.82);box-shadow:0 2px 4px rgba(0,0,0,.2)}
-.panel::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.25;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.panel .kicker{font:700 14px/1 var(--narrow);letter-spacing:.18em;text-transform:uppercase;color:var(--purple)}
-.panel h2{font:400 clamp(40px,4.4vw,54px)/.95 var(--title);margin:10px 0 6px;color:var(--black)}
-.panel h2 em{font-style:normal;color:var(--pink);-webkit-text-stroke:1.5px var(--black);paint-order:stroke fill}
-.panel .lead{font-size:17px;margin-bottom:22px}
-.signup label{display:block;font:700 14px/1 var(--narrow);letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
-.signup input{display:block;width:100%;height:58px;padding:0 16px;font:500 18px var(--body);color:var(--black);background:#fff;border:3px solid var(--black);border-radius:0}
-.signup input::placeholder{color:#6b655c}
-.signup input:focus{outline:none;box-shadow:0 0 0 3px var(--pink)}
-.signup input[aria-invalid="true"]{border-color:var(--error)}
-.btn{display:block;width:100%;height:60px;margin-top:12px;border:3px solid var(--black);border-radius:0;cursor:pointer;background:var(--pink);color:#fff;
-  font:400 22px/1 var(--heavy);text-transform:uppercase;letter-spacing:.02em;-webkit-text-stroke:1px var(--black);paint-order:stroke fill;text-shadow:2px 2px 0 var(--black);
-  box-shadow:5px 5px 0 var(--black);transition:transform .12s, box-shadow .12s}
-.btn:hover{background:var(--pink-press)}
-.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--black)}
-.btn[disabled]{opacity:.6;cursor:wait}
-.msg{margin-top:12px;font-weight:700}
-.msg:empty{display:none}
-.msg.err{color:#fff;background:var(--error);padding:8px 12px}
-.note{font-size:14px;margin-top:14px;color:#4a4646}
-.perks{list-style:none;margin-top:22px;border-top:2px dashed rgba(23,23,23,.4);padding-top:14px}
-.perks li{display:flex;gap:10px;align-items:baseline;font-size:16px;padding:4px 0}
-.perks li::before{content:"";flex:none;width:10px;height:10px;background:var(--pink);transform:rotate(45deg);border:1.5px solid var(--black)}
-.done h3{font:400 34px/1 var(--title);color:var(--pink);-webkit-text-stroke:1px var(--black);paint-order:stroke fill;margin-bottom:6px}
-
-footer{max-width:1240px;margin:0 auto;padding:0 24px 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font:700 14px/1 var(--narrow);letter-spacing:.16em;text-transform:uppercase;color:rgba(243,235,221,.8)}
-footer nav{display:flex;gap:20px}
-footer nav a{text-decoration:none;border-bottom:2px solid var(--pink);padding-bottom:3px}
-
-@media (max-width:960px){
-  .stage{grid-template-columns:1fr;max-width:640px;padding:20px 16px 40px;gap:36px}
-  .jacket{transform:none}
-  .panel{transform:none}
-}
-
-.stage{grid-template-columns:minmax(0,1fr) 460px;gap:20px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.disc-wrap{position:relative;z-index:1;text-align:center}
-.jacket{z-index:3}
-.disc-shell{position:relative;width:calc(100% + 110px);margin-left:-110px;aspect-ratio:1;border-radius:50%;
-  -webkit-mask:radial-gradient(circle, transparent 0 6.3%, #000 6.5%);mask:radial-gradient(circle, transparent 0 6.3%, #000 6.5%);
-  filter:drop-shadow(0 22px 30px rgba(0,0,0,.6)) drop-shadow(0 4px 6px rgba(0,0,0,.5))}
-.disc{container-type:inline-size;position:absolute;inset:0;border-radius:50%;
-  background:
-    radial-gradient(circle, transparent 0 13.6%, rgba(255,255,255,.55) 13.8%, rgba(255,255,255,0) 14.3%),
-    radial-gradient(circle, rgba(220,225,235,.35) 0 14%, transparent 14.1%),
-    conic-gradient(from 10deg,#c8ccd6,#f4f4f8 8%,#a9b6c9 16%,#f0c9e6 22%,#c7f0e1 28%,#f5f0c4 34%,#cfd2dc 42%,#fbfbfd 52%,#b4bccb 60%,#e7cdf3 68%,#c9eef4 74%,#f3eccb 80%,#c8ccd6 90%,#f4f4f8 100%)}
-.disc::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
-  background:repeating-radial-gradient(circle, rgba(0,0,0,.035) 0 1px, transparent 1px 3px)}
-.disc.spin{animation:discspin 2.4s cubic-bezier(.2,.7,.3,1) 1, discloop 5s linear 2.4s infinite}
-@keyframes discspin{from{transform:rotate(0)}to{transform:rotate(1080deg)}}
-@keyframes discloop{from{transform:rotate(0)}to{transform:rotate(360deg)}}
-.label{position:absolute;inset:1.6%;border-radius:50%;overflow:hidden;
-  -webkit-mask:radial-gradient(circle closest-side, transparent 0 38%, #000 38.4%);mask:radial-gradient(circle closest-side, transparent 0 38%, #000 38.4%);
-  background:linear-gradient(180deg,#7041A6 0%,#7041A6 49%,#FF168B 49%,#FF168B 51%,#F3EBDD 51%,#F3EBDD 100%);
-  box-shadow:inset 0 0 0 .35cqw rgba(0,0,0,.12)}
-.label::after{content:"";position:absolute;inset:0;opacity:.16;mix-blend-mode:multiply;pointer-events:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.hubring{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
-  box-shadow:inset 0 0 0 .25cqw rgba(255,255,255,.7), 0 0 0 .2cqw rgba(0,0,0,.08)}
-.glare{position:absolute;inset:0;border-radius:50%;pointer-events:none;mix-blend-mode:screen;
-  background:
-    conic-gradient(from 0deg, transparent 0 28deg, rgba(255,255,255,.55) 38deg, transparent 50deg 205deg, rgba(255,255,255,.4) 216deg, transparent 230deg 360deg),
-    radial-gradient(circle at 30% 25%, rgba(255,255,255,.35), transparent 45%);
-  -webkit-mask:radial-gradient(circle, #000 0 49%, transparent 50%);mask:radial-gradient(circle, #000 0 49%, transparent 50%);opacity:.55}
-.lbl-top{position:absolute;left:0;right:0;top:11%;font:400 2.6cqw/1 var(--heavy);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
-.lbl-title{position:absolute;left:0;right:0;top:15%;font:400 12cqw/1 var(--title);color:var(--pink);-webkit-text-stroke:.45cqw #fff;paint-order:stroke fill;text-shadow:.5cqw .5cqw 0 #000}
-.lbl-title span{display:inline-block;transform:rotate(-12deg)}
-.disc-form{position:absolute;left:17%;right:17%;top:71%}
-.disc-form .row{display:flex;box-shadow:.8cqw .8cqw 0 #000}
-.disc-form input{flex:1;min-width:0;height:clamp(44px,11cqw,54px);font-size:16px;border:3px solid #000;border-right:0;padding:0 12px;background:#fff}
-.disc-form .btn{width:auto;margin:0;height:clamp(44px,11cqw,54px);padding:0 4cqw;font-size:clamp(16px,4.6cqw,20px);box-shadow:none}
-.disc-form .btn:active{transform:none}
-.lbl-foot{position:absolute;left:0;right:0;top:86%;font:700 2.7cqw/1 var(--narrow);text-transform:uppercase;letter-spacing:.12em;color:var(--purple)}
-.disc-msg{margin:18px auto 0;max-width:380px}
-.disc-msg.ok{color:var(--cream);font-size:18px}
-.disc-perks{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:18px;font:700 14px/1.3 var(--narrow);text-transform:uppercase;letter-spacing:.08em;color:var(--cream)}
-.disc-perks li::before{content:"\2605";color:var(--pink);margin-right:6px}
-.disc-note{margin-top:8px;font-size:14px;color:rgba(243,235,221,.7)}
-@media (max-width:960px){.disc-shell{margin:-34px auto 0;max-width:440px;width:100%}}
-@media (prefers-reduced-motion:reduce){.disc.spin{animation:none}}
-.disc-msg:empty{display:none}
-@media (max-width:960px){.stage{grid-template-columns:1fr;max-width:640px;padding:20px 16px 40px;gap:36px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo+Black&family=Archivo+Narrow:wght@600;700&family=Courier+Prime:wght@400;700&family=VT323&family=Yellowtail&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#email-1">Skip to the signup form</a>
+<a class="skip" href="#collection">Skip to the collection</a>
 
-<main class="stage">
-  <section class="jacket" aria-labelledby="title">
-    <div class="studio-tag" aria-hidden="true"><img src="assets/chiche-logo.webp" width="720" height="720" alt="">CHICHE<br>STUDIOS</div>
-    <p class="prod">Chiche<span>Studios</span></p>
+<div class="warning" id="warning" role="dialog" aria-label="Opening screen" hidden>
+  <div class="in">
+    <h2>WARNING</h2>
+    <p>This collection is the property of Chiche Studios.</p>
+    <p>Unauthorised copying, hiring or wearing of these pieces without style is a serious offence.</p>
+    <p>Approved for general viewing on your street.</p>
+    <p class="skipnote">Tap anywhere to continue</p>
+  </div>
+</div>
 
-    <div class="vcd" aria-hidden="true">
-      <div class="videocd">
-        <svg viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="27" ry="13" fill="none" stroke="#171717" stroke-width="5"/><ellipse cx="30" cy="20" rx="7" ry="3.5" fill="#171717"/><path d="M8 26 Q30 40 52 26" stroke="#fff" stroke-width="3" fill="none"/></svg>
-        Video CD
+<div class="scan" aria-hidden="true"></div>
+<div class="osd" aria-hidden="true">PLAY &#9654;<b id="osd-time">SP 0:00:00</b></div>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="Chiche Studios home">
+      <img src="assets/chiche-logo.webp" width="46" height="46" alt="">
+      <span>Chiche<small>Studios</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#collection">Collection</a>
+      <a href="#how">Pre orders</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <button class="slip-btn" id="open-cart" type="button" aria-haspopup="dialog" aria-controls="cart">
+      <span class="counter" id="cart-count">00</span><span class="lbl">Cart</span>
+    </button>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+
+<main id="top">
+  <section class="hero">
+    <div class="jacket" aria-labelledby="hero-title">
+      <div class="studio-tag" aria-hidden="true"><img src="assets/chiche-logo.webp" width="720" height="720" alt="">CHICHE<br>STUDIOS</div>
+      <p class="prod" aria-hidden="true">Chiche<span>Studios</span></p>
+      <div class="vcd" aria-hidden="true">
+        <div class="videocd">
+          <svg viewBox="0 0 60 40"><ellipse cx="30" cy="20" rx="27" ry="13" fill="none" stroke="#171717" stroke-width="5"/><ellipse cx="30" cy="20" rx="7" ry="3.5" fill="#171717"/><path d="M8 26 Q30 40 52 26" stroke="#fff" stroke-width="3" fill="none"/></svg>
+          Video CD
+        </div>
+        <div class="disc-logo"><small>COMPACT</small><b>disc</b><i>V.C.D.</i></div>
       </div>
-      <div class="disc-logo"><small>COMPACT</small><b>disc</b><i>V.C.D.</i></div>
+      <div class="rating" aria-hidden="true">P1</div>
+      <figure class="cast c1"><img src="assets/cast/IMG_9490.webp" alt="Ladi Kwali Raglan"></figure>
+      <figure class="cast c2"><img src="assets/cast/IMG_9494.webp" alt="Ankara mesh top"></figure>
+      <figure class="cast c3"><img src="assets/cast/IMG_9495.webp" alt="Eyo Sweatshorts"></figure>
+      <figure class="cast c4"><img src="assets/cast/IMG_9493-front.webp" alt="Ankara mesh capri"></figure>
+      <figure class="cast c5"><img src="assets/cast/IMG_9497.webp" alt="Kambi Bandana"></figure>
+      <figure class="cast c6"><img src="assets/cast/IMG_9499.webp" alt="Anya Beanie"></figure>
+      <div class="title-block">
+        <h1 id="hero-title" style="position:relative"><span class="title">Chiche</span><span class="amp" aria-hidden="true">&amp;</span><span class="sub">The Collection</span></h1>
+      </div>
+      <div class="sequel" aria-hidden="true">1</div>
+      <p class="credit">A Chiche Studios production. Wardrobe by Chiche. Now showing on your feed.</p>
+      <div class="wear" aria-hidden="true"></div>
+      <div class="edge" aria-hidden="true"></div>
     </div>
-    <div class="rating" aria-hidden="true">P1</div>
 
-    <!-- Cast collage: the Chiche pieces billed as the cast. -->
-    <figure class="cast c1"><img src="assets/cast/IMG_9490.webp" alt="Chiche raglan with a portrait print of a woman pounding in a mortar"></figure>
-    <figure class="cast c2"><img src="assets/cast/IMG_9494.webp" alt="Purple floral mesh top"></figure>
-    <figure class="cast c3"><img src="assets/cast/IMG_9495.webp" alt="Grey shorts with Chiche varsity lettering"></figure>
-    <figure class="cast c4"><img src="assets/cast/IMG_9498.webp" alt="Dark floral mesh top"></figure>
-    <figure class="cast c5"><img src="assets/cast/IMG_9497.webp" alt="Black Chiche star bandana"></figure>
-    <figure class="cast c6"><img src="assets/cast/IMG_9499.webp" alt="Chiche beanie printed with three pairs of eyes"></figure>
-
-    <div class="title-block">
-      <h1 id="title" style="position:relative"><span class="title">Chiche</span><span class="amp" aria-hidden="true">&amp;</span><span class="sub">The Waitlist</span></h1>
+    <div class="pitch on-dark">
+      <button class="tv" id="tv" type="button" aria-label="Open the piece showing on the television">
+        <svg class="ears" viewBox="0 0 180 70" aria-hidden="true"><line x1="90" y1="68" x2="20" y2="4" stroke="#9a948c" stroke-width="3"/><line x1="90" y1="68" x2="168" y2="10" stroke="#9a948c" stroke-width="3"/><circle cx="20" cy="4" r="4" fill="#9a948c"/><circle cx="168" cy="10" r="4" fill="#9a948c"/><ellipse cx="90" cy="66" rx="20" ry="6" fill="#1d1b19"/></svg>
+        <div class="body">
+          <div class="screen" id="screen">
+            <div class="chan-bg"></div>
+            <div class="static"></div>
+            <span class="tv-osd play" aria-hidden="true">PLAY &#9654;</span>
+            <span class="tv-osd ch" id="tv-ch" aria-hidden="true">CH 01</span>
+            <span class="tv-osd caption" id="tv-cap"></span>
+          </div>
+          <div class="panel" aria-hidden="true"><span class="led"></span><span class="knob"></span><span class="knob k2"></span><span class="grille"></span></div>
+          <span class="brandplate" aria-hidden="true">CHICHE</span>
+        </div>
+        <div class="feet" aria-hidden="true"><i></i><i></i></div>
+      </button>
+      <h2>Part 1 is <em>out now.</em></h2>
+      <div class="ctas">
+        <a class="btn" href="#collection">Shop the collection</a>
+        <a class="btn ghost" href="#how">How pre orders work</a>
+      </div>
     </div>
-    <div class="sequel" aria-hidden="true">1</div>
-    <p class="credit">A Chiche Studios film. Wardrobe by Chiche. Coming soon to your street.</p>
-
-    <div class="wear" aria-hidden="true"></div>
-    <div class="edge" aria-hidden="true"></div>
   </section>
 
-  <section class="disc-wrap" id="join" aria-labelledby="join-title">
-    <div class="disc-shell">
-    <div class="disc" id="disc">
-      <div class="label">
-        <p class="lbl-top">Chiche Studios presents</p>
-        <h2 id="join-title" class="lbl-title">Chiche <span>1</span></h2>
-        <form class="signup disc-form" data-signup novalidate>
-          <label for="email-1" class="sr">Your email</label>
-          <div class="row">
-            <input id="email-1" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required>
-            <button class="btn" type="submit">Join</button>
-          </div>
-        </form>
-        <p class="lbl-foot">Video CD &middot; Disc 1 of 1</p>
+  <section class="club" id="collection" aria-labelledby="collection-title">
+    <div class="wrap">
+      <h2 class="titlecard" id="collection-title"><small>Chiche Studios presents</small><b>The Collection</b><i>Part 1</i></h2>
+      <p class="intro" id="shelf-intro"><strong>Pre orders open 20 December and close 1 January. Shipping starts 10 January 2027.</strong></p>
+      <ul class="shelf" id="shelf"></ul>
+      <div class="tbc"><b>To be continued</b><span>Part 2 coming soon. Join the waitlist below to see it first.</span></div>
+    </div>
+  </section>
+
+  <section class="rewind" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How <em>pre orders</em> work</h2>
+      <p class="lede">Three scenes. No wahala.</p>
+      <ol class="steps">
+        <li class="step"><div class="reel" aria-hidden="true"><i></i><b></b><i></i></div>
+          <div class="stk"><small>SCENE 01</small><h3>Pick your piece</h3><p>Choose your size and add it to your cart. Mix and match as much as you like.</p></div></li>
+        <li class="step"><div class="reel" aria-hidden="true"><i></i><b></b><i></i></div>
+          <div class="stk"><small>SCENE 02</small><h3>Pay to hold it</h3><p>Pay securely with card, bank transfer or USSD through Monnify from Moniepoint. Your piece is held for you from that moment.</p></div></li>
+        <li class="step"><div class="reel" aria-hidden="true"><i></i><b></b><i></i></div>
+          <div class="stk"><small>SCENE 03</small><h3>We ship it to you</h3><p id="ship-step">We make the collection and Pre orders close on 1 January. Orders start shipping on 10 January 2027. You get updates by email.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faq" id="questions" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Any <em>questions?</em></h2>
+      <div class="terms">
+        <details><summary>What does pre order mean?</summary><p>You pay now and we hold the piece for you. We produce the collection after pre orders close, then ship everything out. Your size is guaranteed once you pay.</p></details>
+        <details><summary>When will my order arrive?</summary><p id="faq-ship">Orders start shipping on 10 January 2027. We email you when your order leaves us, with tracking where available.</p></details>
+        <details><summary>How much is delivery?</summary><p id="faq-fees"></p></details>
+        <details><summary>How do I pay?</summary><p>Checkout runs on Monnify, the online payments service from Moniepoint. You can pay with a Nigerian card, bank transfer or USSD. We never see your card details.</p></details>
+        <details><summary>When can I order?</summary><p id="faq-window"></p></details>
+        <details><summary>Can I change my size or cancel?</summary><p>Send us a message on Instagram with your order reference before pre orders close and we will sort it out.</p></details>
       </div>
-      <div class="hubring" aria-hidden="true"></div>
     </div>
-    <div class="glare" aria-hidden="true"></div>
+  </section>
+
+  <section class="members" aria-labelledby="wl-title">
+    <div class="wrap">
+      <div class="card">
+        <div class="holo" aria-hidden="true">PART 2</div>
+        <div>
+          <h2 id="wl-title">See Part 2 first</h2>
+          <p>Join the waitlist for exclusive updates.</p>
+          <form id="waitlist" novalidate>
+            <label for="wl-email" class="sr">Your email</label>
+            <input id="wl-email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required>
+            <button class="btn" type="submit">Join</button>
+          </form>
+          <p class="msg" id="wl-msg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
     </div>
-    <p class="msg disc-msg" role="status" aria-live="polite"></p>
   </section>
 </main>
 
 <footer>
-  <span>Chiche Studios</span>
-  <nav aria-label="Social">
-    <a href="https://www.instagram.com/chiche.ng" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.tiktok.com/@chiche.ng" target="_blank" rel="noopener">TikTok</a>
-    <a href="https://x.com/chiche_ng" target="_blank" rel="noopener">X</a>
-  </nav>
+  <div class="in">
+    <span>&copy; Chiche Studios. Nigeria.</span>
+    <nav aria-label="Social">
+      <a href="https://www.instagram.com/chiche.ng" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@chiche.ng" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://x.com/chiche_ng" target="_blank" rel="noopener">X</a>
+    </nav>
+    <button class="rew" type="button" id="rewind">&#9664;&#9664; REWIND</button>
+  </div>
 </footer>
 
-<script>
-/* MailerLite settings. Copy these two numbers from your MailerLite embedded form code.
-   Look for a URL like https://assets.mailerlite.com/jsonp/ACCOUNT_ID/forms/FORM_ID/subscribe */
-const MAILERLITE_ACCOUNT_ID = "2820650";
-const MAILERLITE_FORM_ID = "205090953335146344";
+<!-- Product page: the back of the cover -->
+<dialog id="pdp" aria-labelledby="pdp-title">
+  <div class="back">
+    <button class="x" type="button" data-close aria-label="Close">&#10005;</button>
+    <div class="gallery grain" id="pdp-gallery">
+      <span class="studio">Chiche Studios</span>
+      <div class="main"><img id="pdp-img" src="" alt=""></div>
+      <div class="thumbs" id="pdp-thumbs"></div>
+    </div>
+    <form class="info" id="pdp-form" novalidate>
+      <p class="presents">Chiche Studios presents</p>
+      <h2 id="pdp-title"></h2>
+      <p class="starring">A Chiche Original</p>
+      <p class="synopsis" id="pdp-blurb"></p>
+      <div class="pick" id="pdp-colours"></div>
+      <div class="pick" id="pdp-sizes"></div>
+      <div class="buyrow">
+        <span class="bigprice" id="pdp-price"></span>
+        <div class="qty" role="group" aria-label="Quantity">
+          <button type="button" id="q-minus" aria-label="One less">&minus;</button>
+          <output id="q-val" aria-live="polite">1</output>
+          <button type="button" id="q-plus" aria-label="One more">+</button>
+        </div>
+      </div>
+      <p class="err" id="pdp-err" role="alert"></p>
+      <button class="btn block" type="submit">Add to cart</button>
+    </form>
+  </div>
+</dialog>
 
-/* Count a view in MailerLite form stats, like the original embed does */
-fetch(`https://assets.mailerlite.com/jsonp/${MAILERLITE_ACCOUNT_ID}/forms/${MAILERLITE_FORM_ID}/takel`).catch(() => {});
+<!-- Cart -->
+<div class="scrim" id="scrim"></div>
+<aside class="slip" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+  <div class="slip-head">
+    <p class="club-name" id="cart-title">Your <span>cart</span></p>
+    <p id="cart-sub">Chiche Studios. Pre order slip.</p>
+    <button class="x" type="button" id="close-cart" aria-label="Close cart">&#10005;</button>
+  </div>
+  <div class="slip-body" id="cart-body"></div>
+  <div class="slip-foot" id="cart-foot"></div>
+</aside>
 
-const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-document.querySelectorAll("[data-signup]").forEach(form => {
-  const input = form.querySelector("input");
-  const btn = form.querySelector("button");
-  const msg = form.querySelector(".msg") || document.querySelector(".disc-msg");
-  const showError = text => { msg.textContent = text; msg.className = "msg err"; input.setAttribute("aria-invalid","true"); input.focus(); };
-  input.addEventListener("input", () => { if (input.getAttribute("aria-invalid")) { input.removeAttribute("aria-invalid"); msg.textContent = ""; msg.className = "msg"; } });
-
-  form.addEventListener("submit", async e => {
-    e.preventDefault();
-    const email = input.value.trim();
-    if (!emailOk(email)) return showError("Please enter a full email address, like name@gmail.com.");
-    if (!MAILERLITE_ACCOUNT_ID || !MAILERLITE_FORM_ID) return showError("Signup is not connected yet. Please try again soon.");
-    btn.disabled = true; const label = btn.textContent; btn.textContent = "Sending";
-    const body = new FormData();
-    body.append("fields[email]", email); body.append("ml-submit","1"); body.append("anticsrf","true");
-    try {
-      const res = await fetch(`https://assets.mailerlite.com/jsonp/${MAILERLITE_ACCOUNT_ID}/forms/${MAILERLITE_FORM_ID}/subscribe`, { method:"POST", body });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === false) throw new Error("bad");
-      const disc = document.getElementById("disc");
-      if (disc) {
-        disc.classList.add("spin");
-        input.value = ""; input.placeholder = "You're on the list"; input.disabled = true; btn.textContent = "Done";
-        const m = document.querySelector(".disc-msg"); m.className = "msg disc-msg ok";
-        m.textContent = "You're on the list. Welcome to Chiche. Stay close.";
-        return;
-      }
-      const done = document.createElement("div");
-      done.className = "done"; done.tabIndex = -1;
-      done.innerHTML = "<h3>You're on the list</h3><p>Welcome to Chiche. Stay close.</p>";
-      form.replaceWith(done); done.focus();
-    } catch (err) {
-      btn.disabled = false; btn.textContent = label;
-      showError("Something went wrong. Please try again in a minute.");
-    }
-  });
-});
-</script>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
